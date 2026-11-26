@@ -1,4 +1,4 @@
-name: Build Signed World.apk (Native Android)1
+name: Build Signed World.apk (Native Android)
 
 on:
   push:
