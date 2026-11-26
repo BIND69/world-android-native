@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.World" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#14171D</item>
+        <item name="android:statusBarColor">#14171D</item>
+        <item name="android:navigationBarColor">#14171D</item>
+        <item name="colorPrimary">#7DD3FC</item>
+        <item name="colorSecondary">#6EE7B7</item>
+    </style>
+</resources>
