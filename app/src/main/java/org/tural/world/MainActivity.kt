@@ -275,10 +275,8 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun appendLog(line: String) {
-        val lines = (logView.text.toString() + "
-" + line).lines().takeLast(6)
-        logView.text = lines.joinToString("
-")
+        val lines = (logView.text.toString() + "\n" + line).lines().takeLast(6)
+        logView.text = lines.joinToString("\n")
     }
 
     private fun makeCard(): LinearLayout = LinearLayout(this).apply {
